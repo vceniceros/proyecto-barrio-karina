@@ -1,0 +1,6 @@
+odoo-data/
+db-data/
+.env
+config/odoo.conf
+__pycache__/
+*.pyc
