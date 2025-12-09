@@ -1,0 +1,5 @@
+- recabar informacion fiscal relevante: alquileres, expensas, impuestos y leyes
+- linkear la api con arca ¿?
+- consiliacion bancaria (posibles auditorias)
+- charlar tema espacio
+- vpn y configuracion de networking
